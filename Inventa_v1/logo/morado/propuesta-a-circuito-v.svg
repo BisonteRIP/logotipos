@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="600" viewBox="0 0 1200 600">
+  <title>Inventa — Propuesta A: Circuito V</title>
+  <desc>Wordmark «inventa» en índigo con la v formada por trazas de circuito moradas y nodos; punto de la i morado; eslogan «Si no existe, se inventa.»</desc>
+
+  <g id="wordmark">
+    <text x="244.26" y="330" font-family="Inter" font-weight="800" font-size="190"
+          fill="#1E1B4B">ın</text>
+    <g id="v-circuito">
+    <line x1="444.34" y1="249.77" x2="470.10" y2="303.23" stroke="#7B3AF0" stroke-width="15.4" stroke-linecap="round"/>
+    <line x1="510.10" y1="249.77" x2="484.34" y2="303.23" stroke="#7B3AF0" stroke-width="15.4" stroke-linecap="round"/>
+    <circle cx="437.22" cy="235.00" r="11.00" fill="none" stroke="#7B3AF0" stroke-width="10.80"/>
+    <circle cx="517.22" cy="235.00" r="11.00" fill="none" stroke="#7B3AF0" stroke-width="10.80"/>
+    <circle cx="477.22" cy="318.00" r="11.00" fill="none" stroke="#7B3AF0" stroke-width="10.80"/>
+    </g>
+    <text x="535.66" y="330" font-family="Inter" font-weight="800" font-size="190"
+          fill="#1E1B4B">enta</text>
+    <circle id="punto-i" cx="270.26" cy="198.00" r="16.5" fill="#7B3AF0"/>
+  </g>
+
+  <text id="eslogan" x="600.0" y="408" font-family="Inter" font-weight="600" font-size="25"
+        letter-spacing="6" text-anchor="middle" fill="#6B7280">SI NO EXISTE, SE INVENTA<tspan fill="#7B3AF0" dx="-6">.</tspan></text>
+</svg>
